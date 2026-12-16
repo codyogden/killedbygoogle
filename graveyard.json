@@ -2494,5 +2494,13 @@
     "link": "https://arstechnica.com/gadgets/2025/06/another-one-for-the-graveyard-google-to-kill-instant-apps-in-december/",
     "description": "Android Instant Apps was a feature that let users run parts of Android apps from a link without installing them.",
     "type": "service"
+  },
+  {
+    "name": "Google Cloud Blockchain Node Engine",
+    "dateOpen": "2022-10-27",
+    "dateClose": "2026-12-15",
+    "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push",
+    "description": "Google Cloud Blockchain Node Engine was a managed service that let developers run blockchain nodes without maintaining their own infrastructure.",
+    "type": "service"
   }
 ]
